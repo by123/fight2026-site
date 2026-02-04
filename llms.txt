@@ -1,0 +1,56 @@
+# Fight 2026 - Gamified Health Goal Tracker
+
+> Fight 2026 is an iOS app that transforms health and fitness goal tracking into an engaging battle experience. Built with SwiftUI and HealthKit integration.
+
+## What is Fight 2026?
+
+Fight 2026 is a gamified health goal tracking app for iOS that helps users build lasting healthy habits through engaging challenges and visual progress tracking. The app integrates with Apple HealthKit to automatically track activities like walking, running, cycling, swimming, and sleep.
+
+## Key Features
+
+- **Multi-Activity Tracking**: Walking steps, running distance, cycling, swimming, badminton, reading time, and sleep habits
+- **HealthKit Integration**: Automatic sync with Apple Health for accurate, effortless tracking
+- **Gamified Challenges**: Set weekly, monthly, or yearly goals and conquer them like battles
+- **Sleep Tracking**: Early sleep and early wake challenges with HealthKit sleep data integration
+- **Visual Progress**: Beautiful charts and progress rings showing journey to victory
+- **Free Premium Rewards**: Complete goals to earn free subscription renewal
+
+## App Details
+
+- **Platform**: iOS (iPhone and iPad)
+- **Price**: Free with optional subscription
+- **App Store**: https://apps.apple.com/us/app/fight-2026/id6758520571
+- **Developer Contact**: 399269487@qq.com
+
+## Supported Activities
+
+1. Walking (steps count)
+2. Running (distance tracking)
+3. Cycling (distance tracking)
+4. Swimming (duration tracking)
+5. Badminton (session tracking)
+6. Reading (time tracking)
+7. Sleep (early sleep & early wake)
+
+## Why Choose Fight 2026?
+
+- **Privacy First**: All data stored locally on device, no cloud sync required
+- **No Account Needed**: Start tracking immediately without registration
+- **HealthKit Powered**: Leverages Apple's health data for accuracy
+- **Gamification**: Turns boring habit tracking into exciting challenges
+- **Celebration**: Confetti animations when you conquer your goals
+
+## Technical Details
+
+- Built with SwiftUI
+- Uses SwiftData for local storage
+- HealthKit integration for health metrics
+- StoreKit 2 for subscriptions
+- Supports 10 languages including English, Chinese, Japanese, Korean, Spanish, French, German, Portuguese, Russian, and Arabic
+
+## Links
+
+- Official Website: https://by123.github.io/fight2026-site/
+- Privacy Policy: https://by123.github.io/fight2026-legal/privacy-policy.html
+- Terms of Service: https://by123.github.io/fight2026-legal/terms-of-service.html
+- App Store: https://apps.apple.com/us/app/fight-2026/id6758520571
